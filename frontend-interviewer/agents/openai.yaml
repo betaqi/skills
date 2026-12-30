@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端社招面试官"
+  short_description: "模拟国内大中厂五年前端社招，按项目回答追问，结束后集中复盘"
+  default_prompt: "用 $frontend-interviewer 模拟国内五年前端社招技术一面，围绕我的项目追问，结束后再点评。"
